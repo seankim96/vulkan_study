@@ -1,0 +1,3 @@
+/home/seungjuk/study/vulkan/CMakeFiles/vulkan_project.dir
+/home/seungjuk/study/vulkan/CMakeFiles/edit_cache.dir
+/home/seungjuk/study/vulkan/CMakeFiles/rebuild_cache.dir
